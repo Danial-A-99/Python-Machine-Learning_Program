@@ -17,16 +17,23 @@ When I first asked it for an answer it was incredibly repetitive and messy. It g
 Now that I had a reliable tokenizer, I could focus on other aspects of my algorithm such as the weight adjuster and the predictor. There were initialy two main problems. One, The math I had for the weight adjuster changed every value following the algorithm: 
 [diff = floater - next value of word | for all weights in the file: if diff... ] This algorithm always changed the weights of values that may have not even been as close. Two, the predictor changed the values of the weights even when it was meant to simply generate. To fix this issue I created my algorithm in a way where there were boolean values that were meant to turn one system on or off, so if training was off then it automaticaly goes to generation, if training is off it will not generate new text. This fixed that issue.
 
-
-The algorithm seemed to work at some capacity, but i needed more organization, turning a 4 file system into a one file multi class program.
+The algorithm seemed to work at some capacity, but I needed more organization, turning a 4 file system into a one file program. I grouped the main functions into three classes; word_formatters, ml_processor_ ml_model. The word formatters are all the small programs that I needed to use frequently to modify lists, strings, and extract tokens and their values. The ml_processor brought together the tokenizer, the training weight adjuster, and the main function that connected all the parts together. The ml_model was more of the user's end, where they had a trainer, auto trainer, and word generator. Formatting the document in this way allowed for more organization within the system and the file, and it made it easier to check where an issue occurred since that method could be accessed right in the file.
 
 # Implementing JSON
-The newest model that I have made shifts from the use of txt files for storing weights, to instead one big JSON file.
+The newest model that I have made shifts from the use of txt files for storing weights, to instead one big JSON file. The main reason why I did this was because I mainly wanted to get rid of having 10,000 separate word files, and the program having to open and close every file after reading it. JSON was my way to access items within the file easily through dictionaries and keep all the values and the values within those values in a singular file. The main problem when it came to switching from .txt to JSON was switching all the file reads and opens to the JSON ones. When I did get it to work properly, I trained it on one singular Wikipedia file, leading to an incredible moment where I discovered hardware limits. During the training I noticed that the values were being printed extremely slowly, thus I opened task manager and saw that I was using 93% of my 12Gigs of Ram, and it was only climbing. Before I could shut it down it reached 100% and the computer froze. My dad then came and with his experience he got the PC to work. I made the mistake of starting off with a too large dataset. I later used a much smaller data set of just 5 words, when it ran I opened the JSON and found the problem, the program was splitting each word into letters while also keeping the main word as well, significantly increasing the amount of space it should've taken, and due to the massive increase with the small dataset, I can assume that the larger dataset was being split into many more tokens then it should've thus taking the RAM to its limits. *Note: The txt model updated as it went through each word while this model updates at the end*
 
 # The program files include; 
-- main.py
-- neural_connector.py
-- front_inputter_section.py 
-- 3 unfinished programs; visual data scraper, reinforcement trainer, testing.py (to test small segments of code) 
+
+Old Model:
+  - main.py
+  - neural_connector.py
+  - front_inputter_section.py 
+  - 3 unfinished programs; visual data scraper, reinforcement trainer, testing.py (to test small segments of code)
+    
+Newer Model:
+  - ml_model v1.5
+    
+JSON Integrated Model:
+  - ml_model v1.7 
   
 The explanations for each can be found below:
