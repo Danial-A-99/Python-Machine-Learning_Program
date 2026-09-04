@@ -29,6 +29,12 @@ I figured out why me data sets were being split into smaller and smaller parts. 
 
 I tried making a string editor segment that will turn the json.loads() version into the version that the txt files had. I will need to put this segement after the specific word is read i.e "hola" has been read and it's data is ["my | [1.232]","name | [2.12415]"]. So far on a test version it works but i still need to implement it within the actual pathconnector() to ensure that it does the right job at the right place. Essentialy I have to translate the string into a version that the algorithm can process, but at the same time I need to ensure that when the algortihm wants to re-write the data into the json file, it must do so in the format that was there before the text was changed. 
 
+# Image & Sound Data Handling
+
+As of now I have yet to handle image and sound data. I have some experience with Java Image handling from the CompSci project & I have attempted to use an image RGB value retriever (imported library) in python. but I would need to adjust the entire model to make it handle those values. I will attempt those values after creating an accurate text generation algorithm.
+But I do have some ideas on how to handle image RGB values and predict the next ones. First I'll need to ensure the image inputs have a limited size to create at least a one sized image generator. Secondly, I think it's possible to have the pixel values be predicted by the word algorithm but will obviously need to test and verify that.
+
+
 # The program files include; 
 
 Old Model:
