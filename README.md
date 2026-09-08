@@ -29,6 +29,8 @@ I figured out why me data sets were being split into smaller and smaller parts. 
 
 I tried making a string editor segment that will turn the json.loads() version into the version that the txt files had. I will need to put this segement after the specific word is read i.e "hola" has been read and it's data is ["my | [1.232]","name | [2.12415]"]. So far on a test version it works but i still need to implement it within the actual pathconnector() to ensure that it does the right job at the right place. Essentialy I have to translate the string into a version that the algorithm can process, but at the same time I need to ensure that when the algortihm wants to re-write the data into the json file, it must do so in the format that was there before the text was changed. 
 
+THe string editor worked! It successfully stopeed the token duplication. Also I made it so that the training reseter was adjusted for a single json file and so that {}{ was removed to allow for the file to open correctly at all times. {}{ was removed by a tiny program at the end of each training.
+
 # Image & Sound Data Handling
 
 As of now I have yet to handle image and sound data. I have some experience with Java Image handling from the CompSci project & I have attempted to use an image RGB value retriever (imported library) in python. but I would need to adjust the entire model to make it handle those values. I will attempt those values after creating an accurate text generation algorithm.
