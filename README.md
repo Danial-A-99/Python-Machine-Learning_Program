@@ -1,7 +1,7 @@
-# Python-Machine-Learning_Program
+# Python-Machine-Learning-Program
 
 # What it is:
-This repository contains some of the code and history regarding my machine learning algorithm that relies solely on built in python libraries and required me to make algorithms to calculate weights, control values, and develop a means of predicting the next word. It is a culmination of three years worth of trial, error, and learning. And this was made to understand the fundamentals of how machines learn and predict.
+This repository contains some of the code and history regarding my machine learning algorithm that relies solely on built in python libraries and required me to make algorithms to calculate weights, manipulate values, and develop a means of predicting the next word. It is a culmination of three years worth of trial, error, and learning. And this was made to understand the fundamentals of how machines learn and predict.
 
 # Why Make The Project?
 The idea started back in the 9th grade when I wanted to create an AI like J.A.R.V.I.S from iron man. I was incredibly intrigued by the way J.A.R.V.I.S acted and the abilities he possesed throughout the movie. At the same time, AI models such as ChatGPT and Gemini were making their mark in the tech industry, inspiring me to discover how the models worked and the technological magic that powered them. These two factors plus the fact that I had activley been programming in python, lead me to begin the project. 
@@ -29,7 +29,12 @@ I figured out why me data sets were being split into smaller and smaller parts. 
 
 I tried making a string editor segment that will turn the json.loads() version into the version that the txt files had. I will need to put this segement after the specific word is read i.e "hola" has been read and it's data is ["my | [1.232]","name | [2.12415]"]. So far on a test version it works but i still need to implement it within the actual pathconnector() to ensure that it does the right job at the right place. Essentialy I have to translate the string into a version that the algorithm can process, but at the same time I need to ensure that when the algortihm wants to re-write the data into the json file, it must do so in the format that was there before the text was changed. 
 
-THe string editor worked! It successfully stopeed the token duplication. Also I made it so that the training reseter was adjusted for a single json file and so that {}{ was removed to allow for the file to open correctly at all times. {}{ was removed by a tiny program at the end of each training.
+The string editor worked! It successfully stopped the token duplication. Also I made it so that the training reseter was adjusted for a single JSON file and so that {}{ was removed to allow for the file to open correctly at all times. {}{ was removed by a tiny program at the end of each training. But now only one word appears for every key. I think it is because I was either formatting the lists in a way where only one word is left or it might only append one word or overwrite the one word. We Will See!
+
+# Why Are There No Git Commits For The Python Files Before Today?
+
+I recently found out about Git and its applications, I was afraid that the code I would write would somehow be stolen even though it was on private repo. Furthermore I was unaware that you could use git on a personal PC and then upload to the GitHub repo. These silly reasons are why there are no commits for the python files before the date. The moment I learned about git on computer's is the moment I started using it. 
+
 
 # Image & Sound Data Handling
 
