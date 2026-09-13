@@ -30,14 +30,17 @@ I figured out why me data sets were being split into smaller and smaller parts. 
 I tried making a string editor segment that will turn the json.loads() version into the version that the txt files had. I will need to put this segement after the specific word is read i.e "hola" has been read and it's data is ["my | [1.232]","name | [2.12415]"]. So far on a test version it works but i still need to implement it within the actual pathconnector() to ensure that it does the right job at the right place. Essentialy I have to translate the string into a version that the algorithm can process, but at the same time I need to ensure that when the algortihm wants to re-write the data into the json file, it must do so in the format that was there before the text was changed. 
 
 The string editor worked! It successfully stopped the token duplication. Also I made it so that the training reseter was adjusted for a single JSON file and so that {}{ was removed to allow for the file to open correctly at all times. {}{ was removed by a tiny program at the end of each training. But now only one word appears for every key. I think it is because I was either formatting the lists in a way where only one word is left or it might only append one word or overwrite the one word. We Will See! The test code for the reformatter for json is here:
-data = ogdata["that"] (It's connected to a json file) \n
-data = str(data).replace("|","").replace("[","|").replace("]","|").replace(",","").replace("'","").split("|") \n
-newdata = [] \n
-for piece in data: \n
-if len(piece) >= 1: \n
-    newdata.append(piece) #potential fix to the issue of excessive text duplication \n
-data = newdata \n
-print(data) \n
+```
+data = ogdata["that"] (It's connected to a json file)
+data = str(data).replace("|","").replace("[","|").replace("]","|").replace(",","").replace("'","").split("|")
+newdata = []
+for piece in data:
+if len(piece) >= 1:
+    newdata.append(piece) #potential fix to the issue of excessive text duplication
+data = newdata
+print(data)
+```
+^ I just found out I could do this :D pretty cool! ^
 
 # Why Are There No Git Commits For The Python Files Before Today?
 
