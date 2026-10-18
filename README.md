@@ -42,6 +42,8 @@ print(data)
 ```
 ^ I just found out I could do this :D pretty cool! ^
 
+Finally figured out why the values were being split after the above. It turns out I was supposed to append each word instead of the entire string (what I did for txt files). One line of code stopped duplication :), but the above helped narrow it down as without it the JSON would not be split properly. Now I just need to remove word duplicates and it should be good to go! We will see :D
+
 # Why Are There No Git Commits For The Python Files Before Today?
 
 I recently found out about Git and its applications, I was afraid that the code I would write would somehow be stolen even though it was on private repo. Furthermore I was unaware that you could use git on a personal PC and then upload to the GitHub repo. These silly reasons are why there are no commits for the python files before the date. The moment I learned about git on computer's is the moment I started using it. 
