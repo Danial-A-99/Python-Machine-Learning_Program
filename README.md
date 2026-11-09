@@ -54,6 +54,9 @@ I recently found out about Git and its applications, I was afraid that the code 
 As of now I have yet to handle image and sound data. I have some experience with Java Image handling from the CompSci project & I have attempted to use an image RGB value retriever (imported library) in python. but I would need to adjust the entire model to make it handle those values. I will attempt those values after creating an accurate text generation algorithm.
 But I do have some ideas on how to handle image RGB values and predict the next ones. First I'll need to ensure the image inputs have a limited size to create at least a one sized image generator. Secondly, I think it's possible to have the pixel values be predicted by the word algorithm but will obviously need to test and verify that.
 
+# Name Of The Program
+
+I should've done it earlier but now I have come up with a name that suits my ml model the best as I see it. I decided to name it NIGEL, which stands for Not Intelligent Great Experiential Learner. This name I think iterates what the model really is, and I found it to be one of those names that both sounds good and is fluid to say. That's why that is it's official name as of now :D
 
 # The program files include; 
 
