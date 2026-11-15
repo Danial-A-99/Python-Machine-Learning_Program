@@ -44,6 +44,8 @@ print(data)
 
 Finally figured out why the values were being split after the above. It turns out I was supposed to append each word instead of the entire string (what I did for txt files). One line of code stopped duplication :), but the above helped narrow it down as without it the JSON would not be split properly. Now I just need to remove word duplicates and it should be good to go! We will see :D
 
+Took out two birds with one stone, both the slowness of the training and text generation and the duplicates. I decided to use dictionaries in dictionaries. So instead of having strings be in a list in a key in the JSON file each key now has its own set of keys and those keys lead to a value. It speeds up the process because now I have to need to split values and manipulate strings, all i need to do is go to the key and get the value, or find the key using the value. A breakthrough in this project is what this is. Before a wikipedia page took 2 minutes and slowed down over time cause it had to close and open files over and over again. Now, 7 wikipedia pages worth of content in 6 seconds. There are still problems though, such as converting some upper methods into the new reading style, and getting it to generate text without repeating it infinitly. I hope to update!
+
 # Why Are There No Git Commits For The Python Files Before Today?
 
 I recently found out about Git and its applications, I was afraid that the code I would write would somehow be stolen even though it was on private repo. Furthermore I was unaware that you could use git on a personal PC and then upload to the GitHub repo. These silly reasons are why there are no commits for the python files before the date. The moment I learned about git on computer's is the moment I started using it. 
